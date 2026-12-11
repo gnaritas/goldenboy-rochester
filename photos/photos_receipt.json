@@ -1,0 +1,83 @@
+{
+ "slug": "goldenboy-rochester",
+ "biz": "Goldenboy",
+ "detail_name": "Goldenboy",
+ "matched_name": "Goldenboy",
+ "matched_addr": "650 Park Ave, Rochester, NY 14607",
+ "fid": "0x89d6b50031c3e4b1:0x34d99e546eb3534f",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-11T12:20:20-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1_d0YX2HlWu19B_LUwpwdqMNmlYPZ_aZtMSCw1aoyq2X4jnI5IjvRGymomrLtKOW4RvbVPSngWXGDhJMy5TLmHspG7I86iZU7_eZP2j-7hyRWkHTt8-KtVxxZwgFy8c2FWhXvSXsKP0BY=w900-h675-p-k-no",
+   "bytes": 117694,
+   "w": 900,
+   "h": 675,
+   "sha256": "1c6db2577008efee",
+   "verdict": "MATCH \u2014 plated roast-beef sandwich on blistered sesame roll + seasoned fries with gravy/ketchup cups on patterned table; zero text or signage in frame; own-listing food shot",
+   "alt": "Roast beef sandwich on a blistered sesame roll with seasoned fries, gravy and ketchup at Goldenboy",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1_d0YX2HlWu19B_LUwpwdqMNmlYPZ_aZtMSCw1aoyq2X4jnI5IjvRGymomrLtKOW4RvbVPSngWXGDhJMy5TLmHspG7I86iZU7_eZP2j-7hyRWkHTt8-KtVxxZwgFy8c2FWhXvSXsKP0BY=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfen9ky1zxtojyT8ZiwI7c4o1QA89WBugvIhAb_o9yqRtUqJASmr-vBzqlmz3ZjFZlYhUowGupVsMM6nmbP_0BINqdXedWFhKl0Z3LSTHF0w4o3ZCMcstUZJxzBAreYvUxPQ28wDvzB0BdD=w900-h675-p-k-no",
+   "bytes": 94527,
+   "w": 900,
+   "h": 675,
+   "sha256": "28b1236f3f7541c1",
+   "verdict": "MATCH \u2014 dim bar interior: wood-slat walls, terrazzo bar top, globe pendant lights, bartender behind counter with shaker row, stocked back bar; only text-like element is an unreadable green exit-sign glow; no foreign business name",
+   "alt": "Bartender working behind the terrazzo bar at Goldenboy under globe pendant lights",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfen9ky1zxtojyT8ZiwI7c4o1QA89WBugvIhAb_o9yqRtUqJASmr-vBzqlmz3ZjFZlYhUowGupVsMM6nmbP_0BINqdXedWFhKl0Z3LSTHF0w4o3ZCMcstUZJxzBAreYvUxPQ28wDvzB0BdD=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBwTQnk0mzULo8eT1vfRaSDg66S8UZG4ZozPgrjpzpYim2NxD_b-eaAkv0IgDVQKTrm3XeDREtL-pE8YyvMVGS0xhhqyvCwjGgWu3y_EN8UVK_asbLcdEx_Ym8OoUP3tBJBfy6vW1jdcIL=w900-h675-p-k-no",
+   "bytes": 97628,
+   "w": 900,
+   "h": 675,
+   "sha256": "68e38b72d3d9d57e",
+   "verdict": "MATCH \u2014 dining-room scene at table level: sugared-rim cocktail, salads, salmon bowl, exposed brick, dried-flower decor; no signage of any kind in frame",
+   "alt": "Cocktail with a sugared rim and salads on the exposed-brick wall tables of the Goldenboy dining room",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBwTQnk0mzULo8eT1vfRaSDg66S8UZG4ZozPgrjpzpYim2NxD_b-eaAkv0IgDVQKTrm3XeDREtL-pE8YyvMVGS0xhhqyvCwjGgWu3y_EN8UVK_asbLcdEx_Ym8OoUP3tBJBfy6vW1jdcIL=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwDEWZliHPJTCtZiNETqO3qlUMoITSQv5OXBPq846qkbLNvkijJbkWrXTIIYz48fIFs2ds1Z894mUC6XJq_p3lRbJ33Gg1mb46iWEiMgRwVDUPnYQdY_2B41zcUvAd0z5pHnQPWLMLxKs=w900-h675-p-k-no",
+   "bytes": 112364,
+   "w": 900,
+   "h": 675,
+   "sha256": "ff2a32b01db557ca",
+   "verdict": "MATCH \u2014 'GOLDENBOY' menu header legible in outlined capitals (THE 6P MENU \u2022 $25 PB; Salads: THE WEDGE, ROMAINE; Appetizers: soup of the day, shrimp & clams, crab & artichoke dip) on cream terrazzo table; only business name in frame is Goldenboy",
+   "alt": "Goldenboy menu on a terrazzo table \u2014 salads and appetizers including the wedge salad and shrimp & clams",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwDEWZliHPJTCtZiNETqO3qlUMoITSQv5OXBPq846qkbLNvkijJbkWrXTIIYz48fIFs2ds1Z894mUC6XJq_p3lRbJ33Gg1mb46iWEiMgRwVDUPnYQdY_2B41zcUvAd0z5pHnQPWLMLxKs=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAuPAglEKHaMrI3_3CJUpW3kcQGB330LBhneE4VGlKb99zFKocH4GbwJ10YOji__hvl0lm6JFLlfV_LDNAuVSLZ3y7ZiC4YohmoAE-CNT36YLvO4D5usz9Lp5qnKD8uThPoZg3X4J-0PKg=w900-h675-p-k-no",
+   "bytes": 119409,
+   "w": 900,
+   "h": 675,
+   "sha256": "2d8796cd5683b22d",
+   "verdict": "MATCH \u2014 loaded steak fries with melted cheese, gravy, mushrooms and chives in a yellow enamel dish on terrazzo; leather bistro chair + polished concrete floor behind; no text in frame",
+   "alt": "Loaded fries with cheese, gravy, mushrooms and chives in a yellow enamel dish at Goldenboy",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAuPAglEKHaMrI3_3CJUpW3kcQGB330LBhneE4VGlKb99zFKocH4GbwJ10YOji__hvl0lm6JFLlfV_LDNAuVSLZ3y7ZiC4YohmoAE-CNT36YLvO4D5usz9Lp5qnKD8uThPoZg3X4J-0PKg=w900-h675-p-k-no"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgVs8BJTdsYgV9qg_mdWG4wLnjwcLMOpHXff8QfD2fAeiPSmoIBJa9vUPBuj8LeIE3ACdO409N1xqE_aljpVryi4JHJ_Mgw8J8mUB2vgDIKMqVW1BCE4V0wZ6oRpl-I5LNRERRMMufzeiv=w900-h675-p-k-no",
+   "bytes": 105175,
+   "w": 900,
+   "h": 675,
+   "sha256": "6906a90be80f17aa",
+   "verdict": "MATCH \u2014 fluted tumbler negroni-style cocktail with large ice cube on cream terrazzo; blurred black menu card behind; no legible foreign business name",
+   "alt": "Negroni-style cocktail in a fluted tumbler on a terrazzo table at Goldenboy",
+   "source_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgVs8BJTdsYgV9qg_mdWG4wLnjwcLMOpHXff8QfD2fAeiPSmoIBJa9vUPBuj8LeIE3ACdO409N1xqE_aljpVryi4JHJ_Mgw8J8mUB2vgDIKMqVW1BCE4V0wZ6oRpl-I5LNRERRMMufzeiv=w900-h675-p-k-no"
+  }
+ ],
+ "photos_available_on_listing": 8,
+ "business": "Goldenboy",
+ "gallery_eligible": 6,
+ "signage_note": "All 6 candidates are photos from the shop's OWN Google listing (grass-cs URLs, listing fid 0x89d6b50031c3e4b1:0x34d99e546eb3534f); listing detail name 'Goldenboy' + address '650 Park Ave, Rochester, NY 14607' exact-matched the card facts before download. Vision-checked every photo for signage: the only legible business name in any frame is 'GOLDENBOY' (photo-4 menu header); no 'Rosso' (644 Park Ave sister concept), no 'Starbucks' (former tenant), no third-party storefront signage anywhere. Zero HOLD triggers. Ships the first 4 (photo-1..4) per inject default; photos 5-6 stay on the receipt as reserves. Card t_260aa3f8 2026-12-11."
+}
